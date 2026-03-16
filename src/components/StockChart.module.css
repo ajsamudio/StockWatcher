@@ -1,0 +1,135 @@
+.container {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px 14px;
+  box-shadow: var(--card-shadow);
+  transition: background 0.25s, border-color 0.25s;
+}
+
+.chartHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.stockInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tickerBadge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.stockName {
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.3px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--text3);
+}
+
+.divider {
+  color: var(--border2);
+  font-size: 10px;
+}
+
+.priceBlock {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.change {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.rangeRow {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.rangeBtn {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  transition: all 0.15s;
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.3px;
+}
+.rangeBtn:hover:not(.active) {
+  background: var(--bg4);
+  color: var(--text);
+  border-color: var(--border2);
+}
+.rangeBtn.active {
+  background: var(--blue-bg);
+  color: var(--blue-text);
+  border-color: var(--blue);
+}
+
+.chartWrap {
+  margin: 0 -4px;
+}
+
+.tooltip {
+  background: var(--bg4);
+  border: 1px solid var(--border2);
+  border-radius: 7px;
+  padding: 8px 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.tooltipTime {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--text3);
+  margin-bottom: 2px;
+}
+.tooltipPrice {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.prevClose {
+  margin-top: 8px;
+  font-family: 'IBM Plex Mono', monospace;
+}

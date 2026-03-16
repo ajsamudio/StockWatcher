@@ -1,0 +1,48 @@
+.appShell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+  transition: background 0.25s;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.aside {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Dot grid background on main ── */
+.main {
+  background-image: radial-gradient(circle at 1px 1px, var(--border) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 960px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+  .aside {
+    border-top: 1px solid var(--border);
+    border-left: none;
+    max-height: 400px;
+  }
+}

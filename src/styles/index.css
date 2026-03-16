@@ -1,0 +1,102 @@
+/* ─── FONTS ─────────────────────────────────────────── */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ─── LIGHT THEME ────────────────────────────────────── */
+:root {
+  --bg:        #f4f5f7;
+  --bg2:       #ffffff;
+  --bg3:       #f9fafb;
+  --bg4:       #eef0f3;
+  --border:    #e2e5eb;
+  --border2:   #cdd1db;
+  --text:      #111827;
+  --text2:     #6b7280;
+  --text3:     #9ca3af;
+
+  --green:     #059669;
+  --green-bg:  #d1fae510;
+  --green-chip:#d1fae5;
+  --green-text:#065f46;
+
+  --red:       #dc2626;
+  --red-bg:    #fee2e210;
+  --red-chip:  #fee2e2;
+  --red-text:  #991b1b;
+
+  --blue:      #2563eb;
+  --blue-bg:   #dbeafe;
+  --blue-text: #1e40af;
+
+  --amber:     #d97706;
+  --amber-bg:  #fef3c7;
+  --amber-text:#92400e;
+
+  --purple:    #7c3aed;
+  --purple-bg: #ede9fe;
+  --purple-text:#4c1d95;
+
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.10);
+}
+
+/* ─── DARK THEME ─────────────────────────────────────── */
+[data-theme="dark"] {
+  --bg:        #0a0c10;
+  --bg2:       #0f1117;
+  --bg3:       #151820;
+  --bg4:       #1c2030;
+  --border:    #ffffff12;
+  --border2:   #ffffff22;
+  --text:      #e8eaf0;
+  --text2:     #8b8fa8;
+  --text3:     #545870;
+
+  --green:     #00d4a0;
+  --green-bg:  #00d4a012;
+  --green-chip:#00d4a020;
+  --green-text:#00d4a0;
+
+  --red:       #ff4d6a;
+  --red-bg:    #ff4d6a12;
+  --red-chip:  #ff4d6a20;
+  --red-text:  #ff4d6a;
+
+  --blue:      #4d9fff;
+  --blue-bg:   #4d9fff18;
+  --blue-text: #4d9fff;
+
+  --amber:     #ffb84d;
+  --amber-bg:  #ffb84d18;
+  --amber-text:#ffb84d;
+
+  --purple:    #a855f7;
+  --purple-bg: #a855f718;
+  --purple-text:#a855f7;
+
+  --card-shadow: none;
+  --card-shadow-hover: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* ─── BASE ───────────────────────────────────────────── */
+html, body, #root {
+  height: 100%;
+  font-family: 'Sora', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.5;
+  transition: background 0.25s, color 0.25s;
+}
+
+.mono { font-family: 'IBM Plex Mono', monospace; }
+
+/* ─── SCROLLBAR ──────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text3); }
+
+/* ─── UTILITIES ──────────────────────────────────────── */
+.up   { color: var(--green); }
+.down { color: var(--red); }
+.muted { color: var(--text2); }
